@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="Explore software and data projects by Mariam Noorani.">
+  <title>Projects Hub — Mariam Noorani</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+  <script src="link-previews.js" defer></script>
+</head>
+<body class="projects-page">
+  <div class="reading-progress" aria-hidden="true"><span id="reading-progress-bar"></span></div>
+
+  <div class="command-overlay" id="command-overlay" hidden>
+    <div class="command-dialog" role="dialog" aria-modal="true" aria-label="Quick navigation">
+      <div class="command-input-row">
+        <span>⌕</span>
+        <input id="command-input" type="search" placeholder="Jump to a section or page…" autocomplete="off">
+        <kbd>ESC</kbd>
+      </div>
+      <div class="command-results" id="command-results"></div>
+      <p class="command-hint">Use ↑ ↓ to navigate · Enter to open · Esc to close</p>
+    </div>
+  </div>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="wordmark" href="index.html" aria-label="Mariam Noorani home">M<span>N</span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="projects.html" aria-current="page">Projects</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="command-trigger" type="button" aria-label="Open quick navigation" title="Quick navigation (Ctrl/⌘ K)">Search <kbd>⌘K</kbd></button>
+      <button class="theme-toggle" type="button" aria-label="Toggle color theme">◐</button>
+    </div>
+  </header>
+
+  <main id="main" class="section-wrap hub-main">
+    <div class="hub-breadcrumb">
+      <a href="index.html">Portfolio</a><span>/</span><span>Projects Hub</span>
+    </div>
+
+    <section class="hub-hero">
+      <h1>Projects</h1>
+      <p>Explore my AI applications, web tools, and Linux systems projects.</p>
+    </section>
+
+    <section class="project-browser" aria-label="Browse projects">
+      <div class="browser-toolbar">
+        <label class="search-box">
+          <span aria-hidden="true">⌕</span>
+          <input id="project-search" type="search" aria-label="Search projects" placeholder="Search projects or technologies…" autocomplete="off">
+          <kbd>/</kbd>
+        </label>
+        <div class="browser-tools">
+          <span class="results-count" id="results-count">7 projects</span>
+          <div class="sort-control">
+            <span>SORT</span>
+            <select id="project-sort" aria-label="Sort projects">
+              <option value="default">Default</option>
+              <option value="az">A → Z</option>
+              <option value="category">Category</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div class="filter-row" role="group" aria-label="Filter by category">
+        <button class="filter-chip active" data-filter="all" aria-pressed="true">All work <span>07</span></button>
+        <button class="filter-chip" data-filter="app" aria-pressed="false">Applications <span>05</span></button>
+        <button class="filter-chip" data-filter="analytics" aria-pressed="false">Data <span>01</span></button>
+        <button class="filter-chip" data-filter="personal" aria-pressed="false">Personal <span>01</span></button>
+      </div>
+
+      <div class="project-grid" id="project-grid">
+        <article class="project-tile" data-category="app" data-search="FarmIQ A multi-agent app that helps farmers assess plant disease from leaf images and ask follow-up questions by voice. React,Flask,LangGraph,Supabase"><a class="tile-visual" href="project.html?id=farmiq" aria-label="View FarmIQ project"><span class="visual-label">AI / AGRICULTURE</span><img class="repo-screenshot" src="assets/project-screenshots/farmiq/landing.webp" alt="" loading="lazy"></a><h2><a href="project.html?id=farmiq">FarmIQ</a></h2><p>A multi-agent app that helps farmers assess plant disease from leaf images and ask follow-up questions by voice.</p><div class="card-tags"><span>React</span><span>Flask</span><span>LangGraph</span><span>Supabase</span></div></article>
+        <article class="project-tile" data-category="app" data-search="SpectrumCare A developmental-risk screening prototype with questionnaire-based assessments and milestone activities. Node.js,Flask,SQLite,Prisma,SHAP"><a class="tile-visual" href="project.html?id=spectrumcare" aria-label="View SpectrumCare project"><span class="visual-label">AI / HEALTH</span><span class="portfolio-type">SC</span></a><h2><a href="project.html?id=spectrumcare">SpectrumCare</a></h2><p>A developmental-risk screening prototype with questionnaire-based assessments and milestone activities.</p><div class="card-tags"><span>Node.js</span><span>Flask</span><span>SQLite</span><span>Prisma</span><span>SHAP</span></div></article>
+        <article class="project-tile" data-category="app" data-search="Intelligent Document Q&amp;A A retrieval-augmented research assistant for asking questions about uploaded documents and following the sources. Python,LangChain,FAISS,Streamlit"><a class="tile-visual" href="project.html?id=rag" aria-label="View Intelligent Document Q&amp;A project"><span class="visual-label">AI / DOCUMENTS</span><img class="repo-screenshot" src="assets/project-screenshots/rag/homepage.webp" alt="" loading="lazy"></a><h2><a href="project.html?id=rag">Intelligent Document Q&amp;A</a></h2><p>A retrieval-augmented research assistant for asking questions about uploaded documents and following the sources.</p><div class="card-tags"><span>Python</span><span>LangChain</span><span>FAISS</span><span>Streamlit</span></div></article>
+        <article class="project-tile" data-category="analytics" data-search="Text-to-SQL Ask a question in plain English and get the generated SQL, a result table, and a chart. Python,Streamlit,Gemini,SQLite"><a class="tile-visual" href="project.html?id=text-to-sql" aria-label="View Text-to-SQL project"><span class="visual-label">AI / DATA</span><img class="repo-screenshot" src="assets/project-screenshots/text-to-sql/screenshot-chinook.webp" alt="" loading="lazy"></a><h2><a href="project.html?id=text-to-sql">Text-to-SQL</a></h2><p>Ask a question in plain English and get the generated SQL, a result table, and a chart.</p><div class="card-tags"><span>Python</span><span>Streamlit</span><span>Gemini</span><span>SQLite</span></div></article>
+        <article class="project-tile" data-category="app" data-search="Linux Resource Monitor A browser-based Linux dashboard for live resource usage and running processes. C,C++17,POSIX,JavaScript"><a class="tile-visual" href="project.html?id=linux-monitor" aria-label="View Linux Resource Monitor project"><span class="visual-label">SYSTEMS / LINUX</span><img class="repo-screenshot" src="assets/project-screenshots/linux-monitor/dashboard.webp" alt="" loading="lazy"></a><h2><a href="project.html?id=linux-monitor">Linux Resource Monitor</a></h2><p>A browser-based Linux dashboard for live resource usage and running processes.</p><div class="card-tags"><span>C</span><span>C++17</span><span>POSIX</span><span>JavaScript</span></div></article>
+        <article class="project-tile" data-category="app" data-search="Aloha A QR-based waste management project described in Mariam’s earlier portfolio. Django,React"><a class="tile-visual" href="project.html?id=aloha" aria-label="View Aloha project"><span class="visual-label">WEB / SUSTAINABILITY</span><span class="portfolio-type">QR</span></a><h2><a href="project.html?id=aloha">Aloha</a></h2><p>A QR-based waste management project described in Mariam’s earlier portfolio.</p><div class="card-tags"><span>Django</span><span>React</span></div></article>
+        <article class="project-tile" data-category="personal" data-search="Earlier Portfolio Mariam’s earlier single-page portfolio with sections for projects, skills, education, and contact. HTML,CSS,JavaScript"><a class="tile-visual" href="project.html?id=portfolio" aria-label="View Earlier Portfolio project"><span class="visual-label">PERSONAL / WEB</span><span class="portfolio-type">MN</span></a><h2><a href="project.html?id=portfolio">Earlier Portfolio</a></h2><p>Mariam’s earlier single-page portfolio with sections for projects, skills, education, and contact.</p><div class="card-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></article>
+      </div>
+
+      <div class="empty-state" id="empty-state" hidden>
+        <span>⌕</span>
+        <h3>No matching projects</h3>
+        <p>Try another search term or clear your category filter.</p>
+        <button id="clear-filters" class="text-link">Clear filters</button>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer section-wrap">
+    <a class="wordmark" href="index.html">M<span>N</span></a>
+
+    <span>© <span id="year"></span> Mariam Noorani</span>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="Mariam Noorani — Computer Science undergraduate building full-stack web apps and AI systems.">
+  <meta property="og:title" content="Mariam Noorani — Portfolio">
+  <meta property="og:description" content="Software, data analytics, and practical ideas made useful.">
+  <meta property="og:type" content="website">
+  <title>Mariam Noorani — Portfolio</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+  <script src="link-previews.js" defer></script>
+  <script src="avatar-mouth.js" defer></script>
+  <script src="avatar.js" defer></script>
+</head>
+<body>
+  <!-- Reading progress bar -->
+  <div class="reading-progress" aria-hidden="true"><span id="reading-progress-bar"></span></div>
+
+  <!-- Quick navigation overlay (Ctrl/⌘ K) -->
+  <div class="command-overlay" id="command-overlay" hidden>
+    <div class="command-dialog" role="dialog" aria-modal="true" aria-label="Quick navigation">
+      <div class="command-input-row">
+        <span>⌕</span>
+        <input id="command-input" type="search" placeholder="Jump to a section or page…" autocomplete="off">
+        <kbd>ESC</kbd>
+      </div>
+      <div class="command-results" id="command-results"></div>
+      <p class="command-hint">Use ↑ ↓ to navigate · Enter to open · Esc to close</p>
+    </div>
+  </div>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Header -->
+  <header class="site-header">
+    <a class="wordmark" href="index.html" aria-label="Mariam Noorani home">M<span>N</span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="projects.html">Projects</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="command-trigger" type="button" aria-label="Open quick navigation" title="Quick navigation (Ctrl/⌘ K)">Search <kbd>⌘K</kbd></button>
+      <button class="theme-toggle" type="button" aria-label="Toggle color theme">◐</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="intro section-wrap" aria-labelledby="intro-title">
+      <div class="intro-panel">
+        <div class="intro-copy">
+          <p class="intro-location">Hassan, Karnataka</p>
+          <h1 id="intro-title">Mariam Noorani</h1>
+          <p class="intro-role">Computer Science student</p>
+          <p class="intro-summary">I build full-stack web applications and AI tools for documents, data, and agriculture.</p>
+          <div class="intro-actions">
+            <a class="button button-primary" href="#featured">Explore projects</a>
+            <a class="button button-outline" href="mailto:mariamnoorani00@gmail.com">Email me</a>
+          </div>
+        </div>
+        <div class="avatar-widget" data-avatar>
+          <div class="avatar-stage">
+            <div class="avatar-character" aria-hidden="true">
+              <img src="assets/mariam-avatar.webp" alt="" width="512" height="512" fetchpriority="high">
+              <span class="avatar-mouth"></span>
+            </div>
+            <img class="avatar-photo" src="assets/mariam-portrait.webp" alt="Portrait of Mariam Noorani" width="780" height="1170" hidden>
+          </div>
+          <div class="avatar-controls">
+            <button class="avatar-play" type="button" hidden><span class="play-icon" aria-hidden="true"></span><span class="play-label">Play introduction</span></button>
+            <button class="avatar-view" type="button" aria-label="Show portrait" title="Show portrait" hidden>⇄</button>
+          </div>
+          <audio src="assets/avatar-intro.mp3" preload="none"></audio>
+          <p class="avatar-status" role="status" hidden></p>
+        </div>
+      </div>
+      <div class="intro-links">
+        <a href="https://github.com/mariam-1209" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://linkedin.com/in/mariam-noorani-95207b297" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a class="resume-link" href="resume.html">Résumé</a>
+      </div>
+    </section>
+
+    <section class="content-section section-wrap home-projects" id="featured" aria-labelledby="projects-title">
+      <div class="work-header">
+        <h2 id="projects-title">Projects</h2>
+        <a class="button button-outline" href="projects.html">Browse all projects</a>
+      </div>
+      <div class="project-grid home-project-grid">
+        <article class="project-tile"><a class="tile-visual" href="project.html?id=farmiq" aria-label="View FarmIQ project"><span class="visual-label">AI / AGRICULTURE</span><img class="repo-screenshot" src="assets/project-screenshots/farmiq/landing.webp" alt="" loading="lazy"></a><h3><a href="project.html?id=farmiq">FarmIQ</a></h3><p>A multi-agent app that helps farmers assess plant disease from leaf images and ask follow-up questions by voice.</p><div class="card-tags"><span>React</span><span>Flask</span><span>LangGraph</span><span>Supabase</span></div></article>
+        <article class="project-tile"><a class="tile-visual" href="project.html?id=spectrumcare" aria-label="View SpectrumCare project"><span class="visual-label">AI / HEALTH</span><span class="portfolio-type">SC</span></a><h3><a href="project.html?id=spectrumcare">SpectrumCare</a></h3><p>A developmental-risk screening prototype with questionnaire-based assessments and milestone activities.</p><div class="card-tags"><span>Node.js</span><span>Flask</span><span>SQLite</span><span>Prisma</span><span>SHAP</span></div></article>
+        <article class="project-tile"><a class="tile-visual" href="project.html?id=rag" aria-label="View Intelligent Document Q&amp;A project"><span class="visual-label">AI / DOCUMENTS</span><img class="repo-screenshot" src="assets/project-screenshots/rag/homepage.webp" alt="" loading="lazy"></a><h3><a href="project.html?id=rag">Intelligent Document Q&amp;A</a></h3><p>A retrieval-augmented research assistant for asking questions about uploaded documents and following the sources.</p><div class="card-tags"><span>Python</span><span>LangChain</span><span>FAISS</span><span>Streamlit</span></div></article>
+        <article class="project-tile"><a class="tile-visual" href="project.html?id=text-to-sql" aria-label="View Text-to-SQL project"><span class="visual-label">AI / DATA</span><img class="repo-screenshot" src="assets/project-screenshots/text-to-sql/screenshot-chinook.webp" alt="" loading="lazy"></a><h3><a href="project.html?id=text-to-sql">Text-to-SQL</a></h3><p>Ask a question in plain English and get the generated SQL, a result table, and a chart.</p><div class="card-tags"><span>Python</span><span>Streamlit</span><span>Gemini</span><span>SQLite</span></div></article>
+        <article class="project-tile"><a class="tile-visual" href="project.html?id=linux-monitor" aria-label="View Linux Resource Monitor project"><span class="visual-label">SYSTEMS / LINUX</span><img class="repo-screenshot" src="assets/project-screenshots/linux-monitor/dashboard.webp" alt="" loading="lazy"></a><h3><a href="project.html?id=linux-monitor">Linux Resource Monitor</a></h3><p>A browser-based Linux dashboard for live resource usage and running processes.</p><div class="card-tags"><span>C</span><span>C++17</span><span>POSIX</span><span>JavaScript</span></div></article>
+        <article class="project-tile"><a class="tile-visual" href="project.html?id=aloha" aria-label="View Aloha project"><span class="visual-label">WEB / SUSTAINABILITY</span><span class="portfolio-type">QR</span></a><h3><a href="project.html?id=aloha">Aloha</a></h3><p>A QR-based waste management project described in Mariam’s earlier portfolio.</p><div class="card-tags"><span>Django</span><span>React</span></div></article>
+        <article class="project-tile"><a class="tile-visual" href="project.html?id=portfolio" aria-label="View Earlier Portfolio project"><span class="visual-label">PERSONAL / WEB</span><span class="portfolio-type">MN</span></a><h3><a href="project.html?id=portfolio">Earlier Portfolio</a></h3><p>Mariam’s earlier single-page portfolio with sections for projects, skills, education, and contact.</p><div class="card-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></article>
+      </div>
+    </section>
+
+    <!-- ═══════ ABOUT ═══════ -->
+    <section class="content-section section-wrap" id="about">
+      <div class="about-grid">
+        <h2>About me</h2>
+        <div class="about-copy"><p>I’m a Computer Science undergraduate at Malnad College of Engineering in Hassan. I work on full-stack development, backend systems, and AI applications using retrieval and agent workflows.</p></div>
+      </div>
+    </section>
+
+    <!-- ═══════ SKILLS ═══════ -->
+    <section class="content-section section-wrap" id="skills">
+      <div class="skills-layout">
+        <h2>Technical skills</h2>
+        <div class="skill-groups"><div class="skill-group"><h3>Languages</h3><div class="tag-list"><span>Python</span><span>Java (basics)</span><span>JavaScript</span><span>SQL</span><span>HTML</span><span>CSS</span></div></div><div class="skill-group"><h3>Frameworks &amp; APIs</h3><div class="tag-list"><span>React</span><span>Flask</span><span>Node.js</span><span>REST APIs</span><span>Streamlit</span></div></div><div class="skill-group"><h3>AI &amp; data</h3><div class="tag-list"><span>LangChain</span><span>LangGraph</span><span>RAG</span><span>FAISS</span><span>MySQL</span><span>Supabase</span></div></div><div class="skill-group"><h3>Tools &amp; concepts</h3><div class="tag-list"><span>GitHub</span><span>VS Code</span><span>DSA</span><span>OOP</span><span>API integration</span><span>Caching</span><span>Rate limiting</span></div></div></div>
+      </div>
+    </section>
+
+    <!-- ═══════ EDUCATION & LEADERSHIP ═══════ -->
+    <section class="content-section section-wrap" id="experience">
+      <h2 class="section-title">Education &amp; leadership</h2>
+      <div class="timeline"><div class="timeline-item"><span class="timeline-date">2023–2027</span><div><h3>B.E. Computer Science and Engineering</h3><p>Malnad College of Engineering · Hassan, Karnataka · CGPA 7.8/10</p></div></div><div class="timeline-item"><span class="timeline-date">DESIGN TEAM</span><div><h3>DevOps Club</h3><p>Event branding, posters, and digital assets for student-led hackathons.</p></div></div><div class="timeline-item"><span class="timeline-date">CERTIFICATION</span><div><h3>Claude Code in Action</h3><p>Anthropic’s course on agentic coding with Claude Code.</p></div></div><div class="timeline-item"><span class="timeline-date">LANGUAGES</span><div><h3>Spoken languages</h3><p>English, Hindi, Urdu, and Kannada</p></div></div></div>
+    </section>
+
+    <!-- ═══════ CONTACT ═══════ -->
+    <section class="contact-section section-wrap" id="contact">
+      <div class="contact-panel">
+        <h2>Let’s collaborate.</h2>
+        <div class="contact-bottom">
+          <p>Get in touch about a project or opportunity.</p>
+          <a class="button button-primary" href="mailto:mariamnoorani00@gmail.com">Get in touch</a>
+        </div>
+      </div>
+      <div class="contact-links">
+        <a href="mailto:mariamnoorani00@gmail.com">mariamnoorani00@gmail.com</a>
+        <a href="https://github.com/mariam-1209" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://linkedin.com/in/mariam-noorani-95207b297" target="_blank" rel="noreferrer">LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-wrap">
+    <a class="wordmark" href="#">M<span>N</span></a>
+    <a href="#main">Back to top</a>
+    <span>© <span id="year"></span> Mariam Noorani</span>
+  </footer>
+</body>
+</html>
